@@ -1,0 +1,20 @@
+# ИС «Интернет-магазин техники»
+Разработчики: Логвинов Матвей Сергеевич , группа 3 ИНФА
+Петросян Араик Рафаелович , группа 3 ИНФА
+```mermaid
+flowchart LR
+  A[Android] -->|REST| D[Django API]
+  C[C# админка] -->|REST| D
+  S[Сайт] --> D
+  D --> DB[(SQLite)]
+```
+## Запуск сервера (Windows)
+    cd web_django
+    python -m venv venv
+    venv\Scripts\activate
+    pip install -r requirements.txt
+    copy .env.example .env
+    python manage.py migrate
+    python manage.py createsuperuser
+    python manage.py runserver
+Товары добавляются на /admin/.
