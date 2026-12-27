@@ -1,1 +1,1 @@
-{% extends "base.html" %}{% block content %}<h1>Мои заказы</h1>{% for o in orders %}<div class="border-bottom py-2">Заказ №{{ o.id }} от {{ o.created|date:"d.m.Y" }}: {{ o.total }} €, {{ o.get_status_display }}</div>{% empty %}<p>Заказов пока нет.</p>{% endfor %}{% endblock %}
+{% extends "base.html" %}{% block content %}<h1>Мои заказы</h1>{% for o in orders %}<div class="border-bottom py-2">Заказ №{{ o.id }} от {{ o.created|date:"d.m.Y" }}: {{ o.total }} ₽, {{ o.get_status_display }}</div>{% empty %}<p>Заказов пока нет.</p>{% endfor %}{% endblock %}
