@@ -1,6 +1,8 @@
 # ИС «Интернет-магазин техники»
-Разработчики: Логвинов Матвей Сергеевич , группа 3 ИНФА
-Петросян Араик Рафаелович , группа 3 ИНФА
+Разработчики:
+
+- Логвинов Матвей Сергеевич, группа 3 ИНФА
+- Петросян Араик Рафаелович, группа 3 ИНФА
 ```mermaid
 flowchart LR
   A[Android] -->|REST| D[Django API]
@@ -18,3 +20,14 @@ flowchart LR
     python manage.py createsuperuser
     python manage.py runserver
 Товары добавляются на /admin/.
+## Запуск десктоп-админки
+Сервер Django должен быть запущен.
+
+    cd desktop_csharp
+    dotnet run
+
+## Скриншоты
+### Заказы
+![Заказы](doc/screenshots/orders.png)
+### Склад
+![Склад](doc/screenshots/stock.png)
