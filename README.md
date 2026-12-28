@@ -31,3 +31,10 @@ flowchart LR
 ![Заказы](doc/screenshots/orders.png)
 ### Склад
 ![Склад](doc/screenshots/stock.png)
+### Сайт
+![Сайт](doc/screenshots/browser.png)
+### Мобильное приложение (светлая и тёмная темы)
+<img src="doc/screenshots/mobile_light.png" width="300"> <img src="doc/screenshots/mobile_dark.png" width="300">
+
+## Запуск мобильного приложения
+Открыть папку mobile_android в Android Studio, запустить сервер Django и нажать Run.
