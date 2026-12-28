@@ -38,3 +38,17 @@ flowchart LR
 
 ## Запуск мобильного приложения
 Открыть папку mobile_android в Android Studio, запустить сервер Django и нажать Run.
+## Сборка APK
+Android Studio: Build → Generate App Bundles or APKs → Build APK(s). Файл: `mobile_android/app/build/outputs/apk/debug/app-debug.apk`.
+
+## Сборка EXE
+    cd desktop_csharp
+    dotnet publish -c Release -r win-x64 --self-contained false -o ..\..\techshop_exe
+
+Запуск: `TechShopAdmin.exe` из папки `techshop_exe` (при работающем сервере).
+
+## Документация
+- [Функциональные требования](doc/1_requirements.md)
+- [Руководство пользователя](doc/2_user_guide.md)
+- [Руководство администратора](doc/3_sysadmin_guide.md)
+- [Требования к README](doc/4_readme_requirements.md)
